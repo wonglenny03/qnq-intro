@@ -1,0 +1,5 @@
+{
+  "name": "QNQ O2C Automation",
+  "description": "Enterprise Order-to-Cash digitization platform featuring WhatsApp automation, Email OCR, and InvoiceNow integration.",
+  "requestFramePermissions": []
+}
